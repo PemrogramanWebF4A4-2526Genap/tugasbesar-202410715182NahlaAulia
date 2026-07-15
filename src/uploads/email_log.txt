@@ -1,0 +1,50 @@
+====================================================
+TIMESTAMP : 2026-07-11 13:40:41
+KEPADA    : 202410715182@mhs.ubharajaya.ac.id
+SUBJEK    : BookVerse - Pembayaran Pesanan #ORD-20 Terverifikasi
+PESAN     : 
+Halo Nahla,
+
+Pembayaran untuk Pesanan #ORD-20 sudah kami terima dan verifikasi.
+Barang sedang disiapkan untuk segera dikirim.
+
+Terima kasih,
+Tim BookVerse
+
+====================================================
+TIMESTAMP : 2026-07-11 13:40:46
+KEPADA    : 202410715182@mhs.ubharajaya.ac.id
+SUBJEK    : BookVerse - Pesanan #ORD-20 Telah Dikirim
+PESAN     : 
+Halo Nahla,
+
+Barang untuk Pesanan #ORD-20 telah dikirim oleh penjual. Silakan tunggu kedatangannya dan jangan lupa klik 'Terima Barang' saat sudah sampai.
+
+Terima kasih,
+Tim BookVerse
+
+====================================================
+TIMESTAMP : 2026-07-15 14:08:20
+KEPADA    : nahla123@gmail.com
+SUBJEK    : BookVerse - Pembayaran Pesanan #ORD-34 Terverifikasi
+PESAN     : 
+Halo Nahla Aulia,
+
+Pembayaran untuk Pesanan #ORD-34 sudah kami terima dan verifikasi.
+Barang sedang disiapkan untuk segera dikirim.
+
+Terima kasih,
+Tim BookVerse
+
+====================================================
+TIMESTAMP : 2026-07-15 14:08:23
+KEPADA    : nahla123@gmail.com
+SUBJEK    : BookVerse - Pesanan #ORD-34 Telah Dikirim
+PESAN     : 
+Halo Nahla Aulia,
+
+Barang untuk Pesanan #ORD-34 telah dikirim oleh penjual. Silakan tunggu kedatangannya dan jangan lupa klik 'Terima Barang' saat sudah sampai.
+
+Terima kasih,
+Tim BookVerse
+

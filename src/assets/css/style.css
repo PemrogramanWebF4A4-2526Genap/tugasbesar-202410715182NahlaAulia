@@ -1,0 +1,133 @@
+/* Custom CSS BookVerse */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* Variabel warna biar gampang ganti tema dan konsisten */
+:root {
+    --primary-color: #1E293B;   /* Dark Slate/Navy (Classic & Elegant) */
+    --secondary-color: #C2410C; /* Burnt Orange/Terracotta (Warm, Classic) */
+    --accent-color: #0F766E;    /* Deep Teal (Untuk harga, premium feel) */
+    --bg-light: #F8FAFC;        /* Cool White (Clean background) */
+    --text-dark: #334155;       /* Slate Gray (Teks tidak hitam pekat, lebih soft) */
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+/* --- Navbar --- */
+.navbar {
+    background-color: white !important;
+    border-bottom: 1px solid #E2E8F0;
+    box-shadow: none;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.navbar .navbar-brand {
+    color: var(--primary-color) !important;
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+.navbar .text-white, .navbar .nav-link {
+    color: var(--text-dark) !important;
+}
+
+.navbar .btn-outline-light {
+    color: var(--primary-color) !important;
+    border-color: #CBD5E1 !important;
+}
+
+.navbar .btn-outline-light:hover {
+    background-color: var(--bg-light) !important;
+    color: var(--primary-color) !important;
+}
+
+/* --- Tombol Utama --- */
+.btn-utama {
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    border-radius: 8px; 
+    font-weight: 600;
+    padding: 10px 24px;
+    transition: all 0.2s ease;
+    box-shadow: none;
+}
+
+.btn-utama:hover {
+    background-color: #9A3412;
+    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(194, 65, 12, 0.15);
+}
+
+/* Warna Harga (Deep Teal - premium look) */
+.text-danger {
+    color: var(--accent-color) !important;
+    font-weight: 700;
+}
+
+/* --- Sidebar Admin & Penjual --- */
+.sidebar {
+    min-height: 100vh;
+    background-color: white;
+    border-right: 1px solid #E2E8F0;
+    color: var(--text-dark);
+}
+
+.sidebar a {
+    color: #64748B; /* Muted Slate Gray */
+    text-decoration: none;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    transition: 0.2s;
+    font-weight: 500;
+    border-left: 3px solid transparent;
+    margin: 4px 0;
+}
+
+.sidebar a:hover, .sidebar a.active {
+    background-color: #FFF7ED; /* Soft Orange Background */
+    color: var(--secondary-color); /* Terracotta Text */
+    border-left: 3px solid var(--secondary-color);
+}
+
+.sidebar a i {
+    margin-right: 12px;
+    font-size: 1.1rem;
+}
+
+.sidebar .sidebar-brand {
+    color: var(--primary-color);
+    font-weight: 800;
+    font-size: 1.4rem;
+    padding: 20px 24px;
+    display: block;
+    border-bottom: 1px solid #E2E8F0;
+    margin-bottom: 10px;
+}
+
+/* --- Kartu & Produk --- */
+.card {
+    border: none;
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.06);
+}
+
+.rating-star {
+    color: #F59E0B;
+}
+
